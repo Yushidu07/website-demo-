@@ -1,0 +1,6 @@
+/* App-level styles live in the design system (src/index.css). */
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
